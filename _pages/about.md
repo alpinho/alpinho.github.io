@@ -6,7 +6,7 @@ subtitle: Researcher at <a href='http://www.jessicagrahn.com/'>The Music and Neu
 
 profile:
   align: right
-  image: alp2026b.jpg
+  image: Portrait_Design_AnaLuPinho_Nov2026.png
   image_circular: true # crops the image to make it circular
   # Former office address (hidden while changing jobs); update with the new address and uncomment:
   # address: >
