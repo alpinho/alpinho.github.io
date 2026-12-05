@@ -6,8 +6,8 @@ subtitle: Researcher at <a href='http://www.jessicagrahn.com/'>The Music and Neu
 
 profile:
   align: right
-  image: alp2026.jpg
-  image_circular: false # crops the image to make it circular
+  image: alp2026b.jpg
+  image_circular: true # crops the image to make it circular
   # Former office address (hidden while changing jobs); update with the new address and uncomment:
   # address: >
   #   <p>WIRB, office #4130</p>
