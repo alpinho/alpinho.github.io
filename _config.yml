@@ -60,9 +60,17 @@ max_width: 1100px
 # Display links to the page with a preview object on social media.
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: https://alpinho.github.io/assets/img/Portrait_Design_AnaLuPinho_Nov2026.png # The site-wide (default for all links) Open Graph preview image (full URL)
-og_image_width: 864 # pixel size of og_image, so Facebook can show it straight away
-og_image_height: 864
+og_image: # leave blank: filled in automatically from `social_preview` below
+og_locale: en_US # Open Graph wants language_TERRITORY, not just "en"
+
+# Preview image shown by social media for links to this site.
+# It is rebuilt from the profile photo (`profile.image` in _pages/about.md) at
+# every build by _plugins/social_preview.rb, so it follows the photo by itself.
+social_preview:
+  enabled: true
+  output: assets/img/social_preview.jpg # PERMANENT address: old posts keep pointing here, so never rename it
+  width: 1200
+  height: 630
 
 # -----------------------------------------------------------------------------
 # Social integration

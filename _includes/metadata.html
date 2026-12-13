@@ -48,7 +48,7 @@
     {%- endif %}
     <meta property="og:image:alt" content="{{ title }}" />
     {%- endif %}
-    <meta property="og:locale" content="{{ site.lang }}" />
+    <meta property="og:locale" content="{{ site.og_locale | default: site.lang }}" />
 
     <!-- Twitter card -->
     <meta name="twitter:card" content="summary" />

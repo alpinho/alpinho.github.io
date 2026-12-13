@@ -28,6 +28,11 @@ jobs:
         gem install bundler -v 2.5.23 # Install the correct version
         bundle install --jobs 4 --retry 3  # Install dependencies properly
 
+    - name: Install ImageMagick  # needed for the responsive images and the social preview image
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y imagemagick
+
     - name: Install deps
       run: |
         npm install -g mermaid.cli
