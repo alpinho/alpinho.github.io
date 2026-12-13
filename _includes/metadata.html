@@ -42,6 +42,11 @@
     <meta property="og:description" content="{%- if page.description -%}{{ page.description }}{%- else -%}{{ site.description }}{%- endif -%}" />
     {% if page.og_image or site.og_image -%}
     <meta property="og:image" content="{%- if page.og_image -%}{{ page.og_image }}{%- else -%}{{ site.og_image }}{%- endif -%}" />
+    {%- if site.og_image_width and site.og_image_height and page.og_image == nil %}
+    <meta property="og:image:width" content="{{ site.og_image_width }}" />
+    <meta property="og:image:height" content="{{ site.og_image_height }}" />
+    {%- endif %}
+    <meta property="og:image:alt" content="{{ title }}" />
     {%- endif %}
     <meta property="og:locale" content="{{ site.lang }}" />
 
